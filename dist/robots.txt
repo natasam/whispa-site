@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://whispa-app.com/sitemap.xml

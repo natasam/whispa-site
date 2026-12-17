@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whispa — Offline Voice Notes</title>
+  <meta name="description" content="Whispa works completely offline. Turn spoken thoughts into notes, emails, task lists or transcripts right on your Android phone.">
+  <link rel="canonical" href="https://whispa-app.com/">
+  <meta name="theme-color" content="#0e1e2e">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://whispa-app.com/">
+  <meta property="og:title" content="Whispa — Offline Voice Notes">
+  <meta property="og:description" content="Whispa works completely offline. Turn spoken thoughts into notes, emails, task lists or transcripts right on your Android phone.">
+  <link rel="alternate" hreflang="en" href="https://whispa-app.com/">
+  <link rel="alternate" hreflang="de" href="https://whispa-app.com/de/">
+  <link rel="alternate" hreflang="es" href="https://whispa-app.com/es/">
+  <link rel="alternate" hreflang="fr" href="https://whispa-app.com/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://whispa-app.com/">
+  <link rel="icon" href="./assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Whispa home">
+        <img src="./assets/icon.png" width="38" height="38" alt="">
+        Whispa
+      </a>
+      <nav aria-label="Main navigation">
+        <a class="nav-formats" href="#formats">How it works</a>
+        <a href="#privacy">Privacy</a>
+        <a class="nav-download" href="https://play.google.com/store/apps/details?id=com.natasam.whispa&amp;utm_source=website&amp;utm_medium=owned&amp;utm_campaign=whispa_offline_demo">Get the app</a>
+        <details class="language">
+          <summary aria-label="Change language · English">
+            <span class="language-name">English</span>
+            <span class="language-code" aria-hidden="true">EN</span>
+          </summary>
+          <ul class="language-list">
+            <li><a href="./" hreflang="en" lang="en" aria-current="page">English</a></li>
+            <li><a href="./de/" hreflang="de" lang="de">Deutsch</a></li>
+            <li><a href="./es/" hreflang="es" lang="es">Español</a></li>
+            <li><a href="./fr/" hreflang="fr" lang="fr">Français</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Offline voice notes</p>
+          <h1 id="hero-title">Whispa</h1>
+          <p class="hero-promise">Speak a thought.<br>Keep the words.</p>
+          <p class="hero-description">Whispa works completely offline, even in airplane mode. Record your voice and turn it into notes, emails, task lists or transcripts on your phone.</p>
+          <a class="button button-light" href="https://play.google.com/store/apps/details?id=com.natasam.whispa&amp;utm_source=website&amp;utm_medium=owned&amp;utm_campaign=whispa_offline_demo">Get it on Google Play</a>
+          <p class="offer">Pay once. No subscription, no account.</p>
+        </div>
+        <figure class="screens" aria-label="Whispa recording and note screens">
+          <img class="screen screen-recording" src="./assets/recording.png" width="590" height="1280" alt="Whispa recording screen showing the timer and audio levels">
+          <img class="screen screen-note" src="./assets/note.png" width="590" height="1280" fetchpriority="high" alt="Whispa showing a transcribed quick note with options to copy it or start a new note">
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap section" id="demo" aria-labelledby="demo-title" lang="en">
+      <div class="section-copy"><h2 id="demo-title">Voice to text, even offline.</h2><p>Watch the 15-second English demo of a recording and its finished note.</p></div>
+      <video controls playsinline preload="none" width="540" height="960" style="display:block;width:100%;max-width:22rem;height:auto;margin-inline:auto;border-radius:1rem" aria-label="Whispa offline voice note demo in English" poster="./assets/note.png">
+        <source src="./assets/whispa-offline-15s.mp4" type="video/mp4">
+        <a href="./assets/whispa-offline-15s.mp4">Watch the Whispa demo</a>
+      </video>
+    </section>
+
+    <section id="formats" class="wrap formats section" aria-labelledby="formats-title">
+      <div class="section-copy">
+        <h2 id="formats-title">One recording, four ways to use it.</h2>
+        <p>Think out loud, then pick the format you need. Copy the text, share it into another app or come back to it in History.</p>
+      </div>
+      <fieldset class="example">
+        <legend>See an example</legend>
+        <input type="radio" name="format" id="quick-note" checked>
+        <label for="quick-note">Quick note</label>
+        <input type="radio" name="format" id="email">
+        <label for="email">Email</label>
+        <input type="radio" name="format" id="task">
+        <label for="task">Task list</label>
+        <input type="radio" name="format" id="transcript">
+        <label for="transcript">Transcript</label>
+        <div class="example-output">
+          <div class="output output-note">
+            <p class="output-label">Quick note</p>
+            <p>Please review the draft by Friday. Let me know if the opening needs work.</p>
+          </div>
+          <div class="output output-email">
+            <p class="output-label">Subject: Please review the draft by Friday</p>
+            <p>Hi,</p>
+            <p>Please review the draft by Friday. Let me know if the opening needs work.</p>
+            <p>Thanks,</p>
+          </div>
+          <div class="output output-task">
+            <p class="output-label">Task list</p>
+            <ul>
+              <li>Review the draft by Friday.</li>
+              <li>Let me know if the opening needs work.</li>
+            </ul>
+          </div>
+          <div class="output output-transcript">
+            <p class="output-label">Transcript</p>
+            <p>Uh, please review the draft by Friday. Let me know if the opening needs work.</p>
+          </div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section id="privacy" class="privacy section" aria-labelledby="privacy-title">
+      <div class="wrap privacy-inner">
+        <div class="section-copy">
+          <h2 id="privacy-title">Transcription stays on your phone.</h2>
+          <p>Whispa stores your recordings and notes on your device. You choose when to copy or share them.</p>
+          <a class="text-link" href="/privacy/" hreflang="en">Read the app privacy policy</a>
+        </div>
+        <dl class="privacy-facts">
+          <div>
+            <dt>Record offline</dt>
+            <dd>Record with the screen locked or while using another app.</dd>
+          </div>
+          <div>
+            <dt>Transcribe, format and save on-device</dt>
+            <dd>Whispa does all of this without an internet connection, an account or a cloud upload. The Android app has no internet permission.</dd>
+          </div>
+          <div>
+            <dt>Control what you share</dt>
+            <dd>Play back the original recording or send a copy as a WAV file.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="wrap download section" aria-labelledby="download-title">
+      <div class="section-copy">
+        <h2 id="download-title">Buy once, keep it.</h2>
+        <p>A one-time in-app purchase unlocks Whispa right after the short intro. No subscription, no account.</p>
+      </div>
+      <a class="button button-dark" href="https://play.google.com/store/apps/details?id=com.natasam.whispa&amp;utm_source=website&amp;utm_medium=owned&amp;utm_campaign=whispa_offline_demo">Get it on Google Play</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="./" aria-label="Whispa home">
+        <img src="./assets/icon.png" width="34" height="34" alt="">
+        Whispa
+      </a>
+      <nav aria-label="Support">
+        <a href="/privacy/" hreflang="en">Privacy policy</a>
+        <a href="mailto:greencodeinnovations@gmail.com">Contact support</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
