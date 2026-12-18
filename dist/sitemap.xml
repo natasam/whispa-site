@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://whispa-app.com/</loc></url>
-  <url><loc>https://whispa-app.com/de/</loc></url>
-  <url><loc>https://whispa-app.com/es/</loc></url>
-  <url><loc>https://whispa-app.com/fr/</loc></url>
-  <url><loc>https://whispa-app.com/privacy/</loc></url>
+  <url><loc>https://whispa-app.com/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://whispa-app.com/de/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://whispa-app.com/es/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://whispa-app.com/fr/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://whispa-app.com/privacy/</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>
