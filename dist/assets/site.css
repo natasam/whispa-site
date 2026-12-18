@@ -301,6 +301,12 @@ dd { color: var(--muted); margin-top: .35rem; line-height: 1.55; }
   .nav-formats { display: none; }
 }
 
+.apps .language-list { min-width: 11.5rem; }
+@media (max-width: 52rem) {
+  .apps .language-name { display: none; }
+  .apps .language-code { display: inline; }
+}
+
 @media (max-width: 29rem) {
   .language-name { display: none; }
   .language-code { display: inline; }

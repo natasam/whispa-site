@@ -1,5 +1,7 @@
 export const copy = {
   en: {
+    apps: "Explore more apps",
+    appsShort: "Apps",
     language: "English",
     languageLabel: "Change language",
     title: "Whispa — Offline Voice Notes",
@@ -49,6 +51,8 @@ export const copy = {
     contact: "Contact support",
   },
   de: {
+    apps: "Weitere Apps",
+    appsShort: "Apps",
     language: "Deutsch",
     languageLabel: "Sprache ändern",
     title: "Whispa — Offline-Sprachnotizen",
@@ -98,6 +102,8 @@ export const copy = {
     contact: "Support kontaktieren",
   },
   es: {
+    apps: "Más apps",
+    appsShort: "Apps",
     language: "Español",
     languageLabel: "Cambiar idioma",
     title: "Whispa — Notas de voz sin conexión",
@@ -147,6 +153,8 @@ export const copy = {
     contact: "Contactar con soporte",
   },
   fr: {
+    apps: "Plus d’apps",
+    appsShort: "Apps",
     language: "Français",
     languageLabel: "Changer de langue",
     title: "Whispa — Notes vocales hors ligne",

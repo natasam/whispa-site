@@ -27,7 +27,18 @@
         <a class="nav-formats" href="#formats">{{how}}</a>
         <a href="#privacy">{{privacy}}</a>
         <a class="nav-download" href="{{storeUrl}}">{{getApp}}</a>
-        <details class="language">
+        <details class="language apps" name="header-menu">
+          <summary>
+            <span class="language-name">{{apps}}</span>
+            <span class="language-code" aria-hidden="true">{{appsShort}}</span>
+          </summary>
+          <ul class="language-list">
+            <li><a href="https://talas-balkanmusic.eu/">Talas Balkan Radio</a></li>
+            <li><a href="https://ingred-app.com/">Ingred</a></li>
+            <li><a href="https://driveser.eu/">Driveser</a></li>
+          </ul>
+        </details>
+        <details class="language" name="header-menu">
           <summary aria-label="{{languageLabel}} · {{language}}">
             <span class="language-name">{{language}}</span>
             <span class="language-code" aria-hidden="true">{{languageCode}}</span>
