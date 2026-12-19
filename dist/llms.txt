@@ -1,0 +1,25 @@
+# Whispa
+
+> Whispa is an offline voice-to-text and dictation app for Android. It records your voice and turns it into a quick note, an email, a task list or a word-for-word transcript, entirely on the phone. It runs the open-source whisper.cpp speech recognition engine on the device, has no internet permission, no account, no ads and no analytics.
+
+Key facts:
+- Get it: https://play.google.com/store/apps/details?id=com.natasam.whispa (Android only for now)
+- Price: a one-time in-app purchase right after the short intro. No subscription, no account.
+- Works fully offline, even in airplane mode. Keeps recording with the screen locked or in another app.
+- Many languages with auto-detect; accuracy is best in English and varies by language.
+- Personal dictionary for names and terms, searchable history, export of the original recording as WAV.
+- Website languages: English, German, Spanish, French.
+
+## Pages
+
+- [Whispa (English)](https://whispa-app.com/)
+- [Whispa (Deutsch)](https://whispa-app.com/de/)
+- [Whispa (Español)](https://whispa-app.com/es/)
+- [Whispa (Français)](https://whispa-app.com/fr/)
+- [Privacy policy](https://whispa-app.com/privacy/)
+
+## Optional
+
+- [Ingred](https://ingred-app.com/): food additive scanner by the same developer
+- [Talas Balkan Radio](https://talas-balkanmusic.eu/): Balkan radio stations app
+- [Driveser](https://driveser.eu/): OBD2 car diagnostics app
